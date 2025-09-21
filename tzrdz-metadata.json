@@ -1,0 +1,23 @@
+{
+  "name": "Tezzardz Protocol",
+  "description": "A DeFi protocol for automated NFT floor price sweeping with tokenized governance",
+  "version": "1.0.0",
+  "license": {
+    "name": "MIT"
+  },
+  "authors": [
+    "Tezzardz Team"
+  ],
+  "homepage": "https://tezzardz.com",
+  "interfaces": [
+    "TZIP-012",
+    "TZIP-016"
+  ],
+  "views": [],
+  "source": {
+    "tools": [
+      "SmartPy"
+    ],
+    "location": "https://github.com/tezzardz/contracts"
+  }
+}
